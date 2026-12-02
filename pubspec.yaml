@@ -15,6 +15,8 @@ dependencies:
   dart_jsonwebtoken: ^3.4.1
   dartz: ^0.10.1
   device_info_plus: ^13.3.0
+  # Per-phone id (device_info_plus only has Build.ID). 1.x needs Flutter 3.47+.
+  android_id: ">=0.5.2+1 <2.0.0"
   dio: ^5.11.1
   dlibphonenumber: ^1.1.74
   elegant_theme: ^0.3.0
